@@ -1,0 +1,3 @@
+9. Seguridad en backups
+- Copias automáticas diarias
+- Almacenamiento externo seguro

@@ -34,3 +34,7 @@ La seguridad en aplicaciones web es fundamental para proteger la información de
 - Uso de HTTPS para cifrar la comunicación
 - Configuración segura del servidor web
 - Restricción de acceso a archivos sensibles del sistema
+
+9. Seguridad en backups
+- Copias automáticas diarias
+- Almacenamiento externo seguro
