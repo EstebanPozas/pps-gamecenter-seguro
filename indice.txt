@@ -19,3 +19,18 @@ La seguridad en aplicaciones web es fundamental para proteger la información de
 - Registro de accesos al sistema (logs)
 - Control de intentos fallidos de inicio de sesión
 - Detección de actividad sospechosa
+
+5. Seguridad en sesiones
+- Uso de sesiones seguras para mantener la autenticación del usuario
+- Expiración automática de sesiones inactivas
+- Protección contra secuestro de sesión
+
+6. Prevención de ataques web
+- Protección contra ataques XSS mediante filtrado de entradas
+- Uso de consultas preparadas para evitar SQL Injection
+- Validación estricta de formularios
+
+7. Seguridad en la infraestructura
+- Uso de HTTPS para cifrar la comunicación
+- Configuración segura del servidor web
+- Restricción de acceso a archivos sensibles del sistema
