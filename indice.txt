@@ -1,0 +1,21 @@
+ÍNDICE - SEGURIDAD DE LA WEB
+
+1. Introducción a la seguridad de la web
+La seguridad en aplicaciones web es fundamental para proteger la información de los usuarios y garantizar el correcto funcionamiento del sistema.
+
+2. Control de accesos
+- Autenticación de usuarios mediante login seguro
+- Contraseñas almacenadas con hash
+- Gestión de roles (usuario / administrador)
+- Restricción de acceso a funciones sensibles
+
+3. Protección de datos
+- Uso de consultas preparadas (PDO)
+- Validación y sanitización de entradas
+- Protección contra ataques XSS
+- Cifrado de contraseñas
+
+4. Monitorización
+- Registro de accesos al sistema (logs)
+- Control de intentos fallidos de inicio de sesión
+- Detección de actividad sospechosa
