@@ -1,0 +1,12 @@
+CIFRADO Y PROTECCIÓN DE DATOS
+
+El sistema protege la información sensible mediante técnicas de cifrado y hash.
+
+Medidas aplicadas:
+- Contraseñas almacenadas con algoritmos de hash seguro (bcrypt)
+- Uso de HTTPS para cifrar la comunicación cliente-servidor
+- Evitar el almacenamiento de datos sensibles en texto plano
+- Protección de datos personales del usuario
+
+Objetivo:
+Garantizar que los datos no puedan ser leídos ni modificados por terceros.

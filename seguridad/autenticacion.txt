@@ -1,0 +1,12 @@
+AUTENTICACIÓN Y CONTROL DE ACCESO
+
+El sistema implementa un mecanismo de autenticación para verificar la identidad de los usuarios mediante un sistema de login.
+
+Medidas aplicadas:
+- Uso de sesiones seguras para mantener al usuario autenticado
+- Contraseñas almacenadas mediante hash (bcrypt o equivalente)
+- Separación de roles: usuario y administrador
+- Restricción de acceso a zonas privadas del sistema
+
+Objetivo:
+Evitar accesos no autorizados y proteger las cuentas de usuario.

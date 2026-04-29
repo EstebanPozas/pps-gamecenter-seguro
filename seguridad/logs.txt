@@ -1,0 +1,12 @@
+REGISTRO Y MONITORIZACIÓN (LOGS)
+
+El sistema implementa registros de actividad para supervisar el comportamiento de los usuarios.
+
+Medidas aplicadas:
+- Registro de intentos de inicio de sesión
+- Almacenamiento de accesos al sistema
+- Detección de actividades sospechosas
+- Monitorización de errores del sistema
+
+Objetivo:
+Detectar ataques, intrusiones o comportamientos anómalos en la aplicación.
