@@ -1,4 +1,4 @@
-ÍNDICE - SEGURIDAD DE LA WEB
+ ÍNDICE - SEGURIDAD DE LA WEB
 
 1. Introducción a la seguridad de la web
 La seguridad en aplicaciones web es fundamental para proteger la información de los usuarios y garantizar el correcto funcionamiento del sistema.
