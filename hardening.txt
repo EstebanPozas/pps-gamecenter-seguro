@@ -1,0 +1,13 @@
+ HARDENING DEL SISTEMA
+
+Medidas aplicadas:
+
+- Eliminación de servicios innecesarios
+- Configuración segura del servidor
+- Uso de HTTPS
+- Firewall activo
+- Control de accesos por roles
+- Principio de mínimo privilegio
+
+Objetivo:
+Reducir la superficie de ataque del sistema.

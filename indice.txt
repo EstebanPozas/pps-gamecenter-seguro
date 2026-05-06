@@ -39,3 +39,4 @@ La seguridad en aplicaciones web es fundamental para proteger la información de
 - Copias automáticas diarias
 - Almacenamiento externo seguro
 - Copias manuales semanales
+- Copias automáticas diarias
