@@ -1,4 +1,4 @@
-HARDENING DEL SISTEMA
+ HARDENING DEL SISTEMA
 
 Medidas aplicadas:
 
