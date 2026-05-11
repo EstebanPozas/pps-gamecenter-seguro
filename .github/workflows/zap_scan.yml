@@ -1,0 +1,27 @@
+name: DAST Scan
+on: [push, workflow_dispatch]
+
+jobs:
+  zap_scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Levantar App Vulnerable
+        run: |
+          docker run --rm -d -p 3000:3000 bkimminich/juice-shop
+          sleep 20
+
+      - name: Instalar e Iniciar ZAP
+        run: |
+          sudo apt-get update
+          sudo apt-get install zaproxy -y
+          zaproxy -cmd -autorun zap_scan.yaml
+
+      - name: Subir Reporte
+        if: always()
+        uses: actions/upload-artifact@v3
+        with:
+          name: ZAP-Report
+          path: zap_report.html

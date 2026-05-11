@@ -1,0 +1,22 @@
+env:
+  contexts:
+    - name: "Local-Scan"
+      urls:
+        - "http://localhost:3000"
+jobs:
+  - type: spider
+    parameters:
+      context: "Local-Scan"
+      url: "http://localhost:3000"
+      maxDuration: 2
+  - type: activeScan
+    parameters:
+      context: "Local-Scan"
+      url: "http://localhost:3000"
+      recurse: true
+      maxDuration: 5
+  - type: report
+    parameters:
+      template: traditional-html
+      reportFile: zap_report.html
+      reportTitle: "ZAP Scan Report"
